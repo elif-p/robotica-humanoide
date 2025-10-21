@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuadro Informativo - Robótica Humanoide</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #00cc66, #6a0dad);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .info-box {
+      background-color: rgba(255, 255, 255, 0.1);
+      margin: 2rem auto;
+      width: 90%;
+      max-width: 800px;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid rgba(255,255,255,0.3);
+    }
+
+    th {
+      background-color: rgba(255,255,255,0.2);
+      font-size: 1.2rem;
+    }
+
+    td {
+      font-size: 1rem;
+    }
+
+    .navigation-buttons {
+      display: flex;
+      justify-content: space-between;
+      padding: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .navigation-buttons a {
+      text-decoration: none;
+      padding: 0.8rem 1.5rem;
+      background-color: white;
+      color: #00cc66;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .navigation-buttons a:hover {
+      background-color: #ffe066;
+      color: #000;
+    }
+
+    footer {
+      background-color: rgba(0,0,0,0.3);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      margin-top: auto;
+    }
+
+    @media (max-width: 600px) {
+      th, td {
+        padding: 0.8rem;
+        font-size: 0.95rem;
+      }
+
+      .navigation-buttons {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+      }
+
+      .navigation-buttons a {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cuadro Informativo: Robótica Humanoide</h1>
+  </header>
+
+  <div class="info-box">
+    <table>
+      <tr>
+        <th>Características</th>
+        <th>Descripción</th>
+      </tr>
+      <tr>
+        <td>Definición</td>
+        <td>Robots diseñados para imitar la forma, movimiento y comportamiento humano, integrando inteligencia artificial y sensores avanzados.</td>
+      </tr>
+      <tr>
+        <td>Sujetos</td>
+        <td>Usuarios, desarrolladores, investigadores y entornos donde interactúan humanos y robots humanoides.</td>
+      </tr>
+      <tr>
+        <td>Finalidad</td>
+        <td>Mejorar la interacción humano-máquina, asistir en tareas complejas y facilitar procesos educativos, médicos y sociales.</td>
+      </tr>
+      <tr>
+        <td>Ejemplos de aplicaciones</td>
+        <td>Asistentes personales, robots educativos, simuladores médicos, robots de recepción y atención al cliente.</td>
+      </tr>
+      <tr>
+        <td>Principio rector</td>
+        <td>Diseño ético, funcional y seguro que promueva la inclusión tecnológica y el bienestar humano.</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="navigation-buttons">
+    <a href="pagina2.html">Atrás</a>
+    <a href="pagina4.html">Siguiente</a>
+  </div>
+
+  <footer>
+     &copy; 2025 Proyecto de Robótica Humanoide. Dayana Rebeca Rogel Navidad.
+  </footer>
+</body>
+</html>
